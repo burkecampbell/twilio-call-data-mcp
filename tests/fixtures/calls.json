@@ -1,0 +1,131 @@
+{
+  "list_response": [
+    {
+      "sid": "CA0000000000000000000000000000001",
+      "direction": "inbound",
+      "from": "+15551234567",
+      "to": "+15559876543",
+      "status": "completed",
+      "startTime": "2026-03-08T14:30:00.000Z",
+      "endTime": "2026-03-08T14:30:42.000Z",
+      "duration": "42",
+      "parentCallSid": null,
+      "forwardedFrom": null,
+      "callerName": "Test Caller",
+      "price": "-0.0085",
+      "priceUnit": "USD",
+      "answeredBy": "agent-alpha",
+      "queueName": "support"
+    },
+    {
+      "sid": "CA0000000000000000000000000000002",
+      "direction": "outbound-dial",
+      "from": "+15559876543",
+      "to": "+15551111111",
+      "status": "completed",
+      "startTime": "2026-03-08T15:00:00.000Z",
+      "endTime": "2026-03-08T15:02:18.000Z",
+      "duration": "138",
+      "parentCallSid": null,
+      "forwardedFrom": null,
+      "callerName": null,
+      "price": "-0.0130",
+      "priceUnit": "USD",
+      "answeredBy": "agent-beta",
+      "queueName": "sales"
+    },
+    {
+      "sid": "CA0000000000000000000000000000003",
+      "direction": "inbound",
+      "from": "+15552222222",
+      "to": "+15559876543",
+      "status": "no-answer",
+      "startTime": "2026-03-08T16:00:00.000Z",
+      "endTime": "2026-03-08T16:00:25.000Z",
+      "duration": "25",
+      "parentCallSid": null,
+      "forwardedFrom": null,
+      "callerName": null,
+      "price": null,
+      "priceUnit": "USD",
+      "answeredBy": null,
+      "queueName": "support"
+    },
+    {
+      "sid": "CA0000000000000000000000000000004",
+      "direction": "inbound",
+      "from": "+15553333333",
+      "to": "+15559876543",
+      "status": "canceled",
+      "startTime": "2026-03-08T17:00:00.000Z",
+      "endTime": "2026-03-08T17:00:10.000Z",
+      "duration": "10",
+      "parentCallSid": null,
+      "forwardedFrom": null,
+      "callerName": null,
+      "price": null,
+      "priceUnit": "USD",
+      "answeredBy": null,
+      "queueName": "support"
+    }
+  ],
+  "single_call": {
+    "sid": "CA0000000000000000000000000000001",
+    "direction": "inbound",
+    "from": "+15551234567",
+    "to": "+15559876543",
+    "status": "completed",
+    "startTime": "2026-03-08T14:30:00.000Z",
+    "endTime": "2026-03-08T14:30:42.000Z",
+    "duration": "42",
+    "parentCallSid": null,
+    "forwardedFrom": "+15550001111",
+    "callerName": "Test Caller",
+    "price": "-0.0085",
+    "priceUnit": "USD"
+  },
+  "child_legs": [
+    {
+      "sid": "CA0000000000000000000000000000010",
+      "direction": "outbound-dial",
+      "from": "+15559876543",
+      "to": "+15554444444",
+      "status": "completed",
+      "startTime": "2026-03-08T14:30:03.000Z",
+      "endTime": "2026-03-08T14:30:42.000Z",
+      "duration": "39"
+    }
+  ],
+  "dst_boundary_calls": [
+    {
+      "sid": "CA0000000000000000000000000000005",
+      "direction": "inbound",
+      "from": "+15551234567",
+      "to": "+15559876543",
+      "status": "completed",
+      "startTime": "2026-03-08T06:30:00.000Z",
+      "endTime": "2026-03-08T06:35:00.000Z",
+      "duration": "300",
+      "parentCallSid": null,
+      "forwardedFrom": null,
+      "callerName": null,
+      "price": null,
+      "priceUnit": "USD"
+    },
+    {
+      "sid": "CA0000000000000000000000000000006",
+      "direction": "inbound",
+      "from": "+15551234567",
+      "to": "+15559876543",
+      "status": "completed",
+      "startTime": "2026-03-08T07:30:00.000Z",
+      "endTime": "2026-03-08T07:35:00.000Z",
+      "duration": "300",
+      "parentCallSid": null,
+      "forwardedFrom": null,
+      "callerName": null,
+      "price": null,
+      "priceUnit": "USD"
+    }
+  ]
+}

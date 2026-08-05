@@ -1,0 +1,65 @@
+{
+  "list_response": [
+    {
+      "sid": "WK0000000000000000000000000000001",
+      "friendlyName": "Agent Alpha",
+      "activityName": "Available",
+      "activitySid": "WA0000000000000000000000000000001",
+      "available": true,
+      "attributes": "{\"contact_uri\":\"+15550000001\",\"skills\":[\"support\",\"sales\"]}",
+      "dateUpdated": "2026-03-08T14:00:00.000Z"
+    },
+    {
+      "sid": "WK0000000000000000000000000000002",
+      "friendlyName": "Agent Beta",
+      "activityName": "Offline",
+      "activitySid": "WA0000000000000000000000000000002",
+      "available": false,
+      "attributes": "{\"contact_uri\":\"+15550000002\",\"skills\":[\"sales\"]}",
+      "dateUpdated": "2026-03-08T13:00:00.000Z"
+    }
+  ],
+  "single_worker": {
+    "sid": "WK0000000000000000000000000000001",
+    "friendlyName": "Agent Alpha",
+    "activityName": "Available",
+    "activitySid": "WA0000000000000000000000000000001",
+    "available": true,
+    "attributes": "{\"contact_uri\":\"+15550000001\",\"skills\":[\"support\",\"sales\"]}",
+    "dateUpdated": "2026-03-08T14:00:00.000Z"
+  },
+  "events": [
+    {
+      "sid": "EV0000000000000000000000000000001",
+      "eventType": "worker.activity.update",
+      "eventDate": "2026-03-08T09:00:00.000Z",
+      "eventDescription": "Worker activity changed to Available",
+      "actorSid": "WK0000000000000000000000000000001"
+    },
+    {
+      "sid": "EV0000000000000000000000000000002",
+      "eventType": "reservation.accepted",
+      "eventDate": "2026-03-08T14:30:00.000Z",
+      "eventDescription": "Reservation accepted",
+      "actorSid": "WK0000000000000000000000000000001"
+    }
+  ],
+  "reservations": [
+    {
+      "sid": "WR0000000000000000000000000000001",
+      "taskSid": "WT0000000000000000000000000000001",
+      "reservationStatus": "completed",
+      "dateCreated": "2026-03-08T14:29:58.000Z",
+      "dateUpdated": "2026-03-08T14:30:33.000Z",
+      "age": 5
+    },
+    {
+      "sid": "WR0000000000000000000000000000002",
+      "taskSid": "WT0000000000000000000000000000002",
+      "reservationStatus": "completed",
+      "dateCreated": "2026-03-08T15:00:00.000Z",
+      "dateUpdated": "2026-03-08T15:02:10.000Z",
+      "age": 3
+    }
+  ]
+}

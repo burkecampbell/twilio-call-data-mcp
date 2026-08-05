@@ -1,0 +1,21 @@
+{
+  "list_response": [
+    {
+      "sid": "RE0000000000000000000000000000001",
+      "callSid": "CA0000000000000000000000000000001",
+      "accountSid": "AC0000000000000000000000000000000",
+      "duration": "42",
+      "channels": "2",
+      "source": "RecordVerb",
+      "status": "completed"
+    }
+  ],
+  "transcriptions": [
+    {
+      "sid": "TR0000000000000000000000000000001",
+      "recordingSid": "RE0000000000000000000000000000001",
+      "transcriptionText": "Hello, I'm calling about my appointment tomorrow. Can you confirm the time?",
+      "status": "completed"
+    }
+  ]
+}

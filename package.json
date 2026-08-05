@@ -1,0 +1,47 @@
+{
+  "name": "twilio-call-data-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for read-only access to Twilio call data with explicit duration semantics, timezone handling, and honest pagination.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "twilio-call-data-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "twilio",
+    "contact-center",
+    "cdr",
+    "voice",
+    "model-context-protocol"
+  ],
+  "author": "Burke Campbell",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/burkecampbell/twilio-call-data-mcp"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "twilio": "^5.7.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.1"
+  }
+}
